@@ -1,0 +1,7 @@
+target/
+goruntu/
+*.exe
+*.log
+*.txt
+!MUELLE-LISANS.txt
+*.zip
